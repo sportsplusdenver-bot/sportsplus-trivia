@@ -1,0 +1,11 @@
+{
+  "sport": "Football",
+  "date": "2026-12-01",
+  "question": "Dec. 1, 1984 Iron Bowl: Auburn trails Alabama 17-15, fourth-and-goal at the 1. Pat Dye passes on a go-ahead field goal and goes for the touchdown. Why did the play fail?",
+  "question_short": "1984 Iron Bowl: Auburn down 2, fourth-and-goal at the 1, skips the kick. Why'd it fail?",
+  "choices": ["Bo Jackson ran the wrong way", "The snap was fumbled", "A penalty wiped out the TD"],
+  "answer": "A: Bo Jackson ran the wrong way",
+  "answer_detail": "On the pitch to Brent Fullwood, Jackson went left while the play went right, leaving Fullwood without his blocker. Alabama stopped him short and won 17-15. It's remembered as \"Wrong Way Bo.\"",
+  "answer_short": "Bo Jackson went left, the play went right, and Alabama stuffed Brent Fullwood to win 17-15.",
+  "source": "College Football Hall of Fame"
+}
