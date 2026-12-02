@@ -1,0 +1,11 @@
+{
+  "sport": "Basketball",
+  "date": "2026-12-02",
+  "question": "On this day in 2021, the Memphis Grizzlies beat the Thunder by the biggest margin in NBA history, and star Ja Morant didn't even play. What was the final margin?",
+  "question_short": "Dec. 2, 2021: Grizzlies set the NBA's biggest blowout record without Ja Morant. Final margin?",
+  "choices": ["73 points", "54 points", "91 points"],
+  "answer": "A: 73 points",
+  "answer_detail": "Memphis won 152-79, wiping out Cleveland's 68-point rout of Miami from 1991. Jaren Jackson Jr. led Memphis with just 27 points.",
+  "answer_short": "Memphis won 152-79, smashing Cleveland's 68-point record from 1991.",
+  "source": "NBA.com"
+}
