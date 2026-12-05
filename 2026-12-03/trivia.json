@@ -1,0 +1,11 @@
+{
+  "sport": "Hockey",
+  "date": "2026-12-03",
+  "question": "On this date in 1929, the Boston Bruins began a 14-game winning streak. In that 44-game season, how many games did Boston lose?",
+  "question_short": "1929-30 Bruins: 44 games, a 14-game win streak. How many games did they lose?",
+  "choices": ["Just 5", "11", "17"],
+  "answer": "A: Just 5 games",
+  "answer_detail": "Boston went 38-5-1 and never lost two in a row all season. Then Montreal beat them twice in the 1930 Stanley Cup Final and took the Cup.",
+  "answer_short": "They went 38-5-1, then Montreal beat them twice in the Stanley Cup Final.",
+  "source": "Hockey-Reference"
+}

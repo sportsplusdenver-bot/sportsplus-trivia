@@ -1,0 +1,11 @@
+{
+  "sport": "Golf",
+  "date": "2026-12-05",
+  "question": "Tiger Woods once went seven years without missing a cut on the PGA Tour. How many tournaments in a row did that streak last?",
+  "question_short": "Tiger Woods went seven years without missing a PGA Tour cut. How many straight events?",
+  "choices": ["88 events", "142 events", "211 events"],
+  "answer": "B: 142 straight events",
+  "answer_detail": "It's still the PGA Tour record, smashing Byron Nelson's old mark of 113. The streak finally ended in May 2005, when Tiger missed the cut at, of all places, the Byron Nelson Championship.",
+  "answer_short": "Still the record. It ended in 2005 at, of all events, the Byron Nelson Championship.",
+  "source": "Golf Channel"
+}

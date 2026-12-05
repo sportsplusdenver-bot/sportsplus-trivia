@@ -1,0 +1,13 @@
+{
+  "sport": "Cycling",
+  "date": "2026-12-04",
+  "question": "Six-day track racing is a European winter tradition. Belgian Patrick Sercu, 1964 Olympic champion and 1974 Tour de France green jersey winner, holds the record for six-day wins. How many did he win?",
+  "question_short": "Six-day track racing's king, Patrick Sercu, started 223 of them. How many did he win?",
+  "choices": ["31 races", "88 races", "152 races"],
+  "answer": "B: 88 six-day wins",
+  "answer_detail": "Sercu won 88 of the 223 six-day races he started from 1961 to 1983, 15 of them with Eddy Merckx. He also won 1964 Olympic gold and the 1974 Tour green jersey.",
+  "answer_short": "Sercu won 88 of 223 six-day starts, 15 of them alongside Eddy Merckx.",
+  "source": "road.cc / Wikipedia",
+  "promo_tag": "Free tote bag this weekend",
+  "promo": "Say this answer at the register Friday through Sunday for a free Sports Plus tote bag. While supplies last."
+}

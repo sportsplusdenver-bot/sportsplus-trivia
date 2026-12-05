@@ -1,0 +1,11 @@
+{
+  "sport": "Rockies",
+  "date": "2026-11-29",
+  "question": "The Rockies have played 34 seasons, made the playoffs five times and even won the 2007 NL pennant. How many NL West division titles have they won?",
+  "question_short": "Five playoff trips and a pennant in 34 seasons. How many division titles for the Rockies?",
+  "choices": ["Two titles", "Just one, in 2007", "Zero"],
+  "answer": "C: Zero, all Wild Cards",
+  "answer_detail": "All five Rockies playoff trips (1995, 2007, 2009, 2017, 2018) came as a Wild Card, and 2026's 58-104 finish made it 34 seasons without a title. Closest call: 2018, when they tied the Dodgers and lost a Game 163.",
+  "answer_short": "All five playoff trips were Wild Cards; 34 seasons, zero NL West crowns as of 2026.",
+  "source": "Baseball-Reference"
+}

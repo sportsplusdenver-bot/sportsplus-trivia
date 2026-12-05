@@ -1,0 +1,11 @@
+{
+  "sport": "Baseball",
+  "date": "2026-11-30",
+  "question": "Nolan Ryan's 5,714 strikeouts are MLB's career record. He also holds the record for walks allowed. How far ahead of No. 2 Steve Carlton is he?",
+  "question_short": "Nolan Ryan also holds MLB's career walks record. How far ahead of No. 2 is he?",
+  "choices": ["962 walks", "About 250 walks", "Just 41 walks"],
+  "answer": "A: 962 walks",
+  "answer_detail": "Ryan walked 2,795 batters in 27 seasons. Carlton is second with 1,833, and Phil Niekro third with 1,809. No other pitcher has even reached 2,000.",
+  "answer_short": "Ryan walked 2,795 hitters; Carlton is second with 1,833. Nobody else reached 2,000.",
+  "source": "MLB.com / Baseball-Reference"
+}
