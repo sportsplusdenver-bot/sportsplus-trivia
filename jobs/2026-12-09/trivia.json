@@ -1,0 +1,11 @@
+{
+  "sport": "Basketball",
+  "date": "2026-12-09",
+  "question": "Wilt Chamberlain scored 78 points in a triple-overtime game on Dec. 8, 1961, then played the next two nights too. How many total points did he score in those three games in three days?",
+  "question_short": "Wilt scored 78 on Dec. 8, 1961, then played two more nights. Three-day total?",
+  "choices": ["142 points", "168 points", "194 points"],
+  "answer": "C: 194 points",
+  "answer_detail": "After 78 against the Lakers, he scored 61 at home against Chicago the next night, then 55 in a road win over the Packers on Dec. 10. He never left the floor: 159 minutes in three games.",
+  "answer_short": "78, then 61, then 55, playing every one of the 159 minutes.",
+  "source": "Basketball-Reference"
+}
