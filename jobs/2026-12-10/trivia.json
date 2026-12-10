@@ -1,0 +1,11 @@
+{
+  "sport": "Hockey",
+  "date": "2026-12-10",
+  "question": "On Dec. 10, 1997, defenseman Michel Petit became the first NHL player to record a point for 10 different teams. What's the NHL record for most teams played for in one career?",
+  "question_short": "Michel Petit was the first NHLer with points for 10 teams. What's the most-teams record?",
+  "choices": ["12 teams", "15 teams", "18 teams"],
+  "answer": "A: 12 teams, by Mike Sillinger",
+  "answer_detail": "Mike Sillinger played for 12 NHL franchises from 1990 to 2009, breaking the old mark of 10 with a 2006 trade to Nashville. Ten players are tied at 10, per Hockey-Reference as of December 2026.",
+  "answer_short": "Mike Sillinger suited up for 12 franchises from 1990 to 2009, still the NHL record.",
+  "source": "Hockey-Reference"
+}
