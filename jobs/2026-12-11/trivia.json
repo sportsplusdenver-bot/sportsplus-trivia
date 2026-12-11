@@ -1,0 +1,13 @@
+{
+  "sport": "Cycling",
+  "date": "2026-12-11",
+  "question": "The first Tour de France after World War I, in 1919, covered 5,560 km of war-damaged roads. Of the 67 riders who started, how many made the final standings?",
+  "question_short": "67 riders started the 1919 Tour de France. How many made the final standings?",
+  "choices": ["Just 10", "34", "52"],
+  "answer": "A: Just 10",
+  "answer_detail": "It's still the fewest finishers in Tour history. That same race debuted the yellow jersey, first worn by Eugène Christophe at the stage 11 start in Grenoble.",
+  "answer_short": "Still the fewest Tour finishers ever, and the race that debuted the yellow jersey.",
+  "source": "Wikipedia: 1919 Tour de France",
+  "promo_tag": "Free tote bag this weekend",
+  "promo": "Say this answer at the register Friday through Sunday for a free Sports Plus tote bag. While supplies last."
+}
