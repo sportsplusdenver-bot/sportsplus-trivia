@@ -1,0 +1,11 @@
+{
+  "sport": "Golf",
+  "date": "2026-12-12",
+  "question": "Jack Nicklaus won a record 18 major championships. He also holds the record for runner-up finishes in the majors. How many times did the Golden Bear finish second?",
+  "question_short": "Jack Nicklaus won 18 majors. How many times did he finish runner-up in one?",
+  "choices": ["19 times", "6 times", "31 times"],
+  "answer": "A: 19 times",
+  "answer_detail": "Nicklaus finished second in a major 19 times, one more than his record 18 wins. Phil Mickelson is next with 12. Add nine thirds and Jack was top three in a major 46 times.",
+  "answer_short": "He was second 19 times, one more than his 18 wins. Mickelson is next with 12.",
+  "source": "PGA Tour"
+}

@@ -1,0 +1,11 @@
+{
+  "sport": "Basketball",
+  "date": "2026-12-06",
+  "question": "In 1981-82 the run-and-gun Denver Nuggets scored 100+ points in every single game. Their NBA-record streak of straight 100-point games ran how long?",
+  "question_short": "The 1981-82 Nuggets never scored under 100. How long did their record 100-point streak last?",
+  "choices": ["82 games", "136 games", "211 games"],
+  "answer": "B: 136 straight games",
+  "answer_detail": "Doug Moe's Nuggets topped 100 every night from January 1981 to December 1982, still the NBA's longest such run. In 1981-82 they averaged 126.5 points but allowed almost as many.",
+  "answer_short": "Denver topped 100 every night from January 1981 to December 1982, an NBA record.",
+  "source": "ESPN / Basketball-Reference"
+}

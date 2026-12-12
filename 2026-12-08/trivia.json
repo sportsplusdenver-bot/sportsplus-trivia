@@ -1,0 +1,11 @@
+{
+  "sport": "Football",
+  "date": "2026-12-08",
+  "question": "On Dec. 8, 1940, the Bears beat Washington 73-0 in the NFL title game, three weeks after losing to them 7-3. Late in the rout, officials asked Chicago to stop kicking extra points. Why?",
+  "question_short": "1940 title game: Bears 73, Washington 0. Why did refs want no more Bears extra-point kicks?",
+  "choices": ["Washington's owner demanded a mercy rule", "The scoreboard couldn't go past 70", "They were running out of footballs"],
+  "answer": "C: Down to their last football",
+  "answer_detail": "So many kicks sailed into the Griffith Stadium crowd that only one ball was left, so officials had Chicago run plays for its last conversions. The Bears scored 11 touchdowns in the most lopsided result in NFL history.",
+  "answer_short": "Kicks kept landing in the stands, leaving one ball, so the Bears ran plays for conversions.",
+  "source": "ChicagoBears.com / History.com"
+}

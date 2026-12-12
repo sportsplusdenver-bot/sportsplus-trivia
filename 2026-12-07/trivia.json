@@ -1,0 +1,11 @@
+{
+  "sport": "Baseball",
+  "date": "2026-12-07",
+  "question": "Two days after Pearl Harbor, Cleveland ace Bob Feller enlisted in the Navy. He was only 23. How many big-league wins did he already have?",
+  "question_short": "Bob Feller enlisted two days after Pearl Harbor, age 23. How many wins did he have?",
+  "choices": ["58 wins", "81 wins", "107 wins"],
+  "answer": "C: 107 wins",
+  "answer_detail": "Feller went 76-33 from 1939 to 1941 alone. He then gave up nearly four seasons serving on the battleship USS Alabama, earned eight battle stars, and still finished with 266 wins.",
+  "answer_short": "He gave up nearly four seasons at sea and still finished with 266 wins.",
+  "source": "Baseball-Reference"
+}
