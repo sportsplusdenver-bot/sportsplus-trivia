@@ -1,0 +1,11 @@
+{
+  "sport": "Basketball",
+  "date": "2026-12-13",
+  "question": "On Dec. 13, 1983, the Nuggets scored 184 points against Detroit in Denver and still lost in triple overtime. How many players in that game scored 40 or more?",
+  "question_short": "The Nuggets scored 184 points in 1983 and lost. How many players scored 40-plus?",
+  "choices": ["Four", "Two", "Six"],
+  "answer": "A: Four players",
+  "answer_detail": "Kiki Vandeweghe (51) and Alex English (47) led Denver, while Isiah Thomas (47) and John Long (41) carried Detroit to a 186-184 win. The 370 combined points are still the NBA record.",
+  "answer_short": "Vandeweghe 51, English 47, Isiah Thomas 47, John Long 41: Pistons won 186-184.",
+  "source": "Basketball-Reference"
+}
