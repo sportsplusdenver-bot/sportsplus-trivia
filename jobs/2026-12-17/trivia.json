@@ -1,0 +1,11 @@
+{
+  "sport": "Hockey",
+  "date": "2026-12-17",
+  "question": "On Dec. 17, 1983, Wayne Gretzky had a goal and five assists against Quebec, reaching 800 career NHL points and 500 assists the same night. How many NHL games had he played to get there?",
+  "question_short": "Wayne Gretzky hit 800 career NHL points on this date in 1983. In how many games?",
+  "choices": ["540 games", "445 games", "352 games"],
+  "answer": "C: Just 352 games",
+  "answer_detail": "Gretzky got there in his 352nd NHL game, early in his fifth season, during an 8-1 win over Quebec. Nobody has ever reached 800 points faster.",
+  "answer_short": "It came in his 352nd game, faster than anyone has ever reached 800 points.",
+  "source": "NHL.com"
+}
