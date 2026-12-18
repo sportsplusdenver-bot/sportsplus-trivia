@@ -1,0 +1,13 @@
+{
+  "sport": "Cycling",
+  "date": "2026-12-18",
+  "question": "On this day in 1898, a car set the first recognized land speed record: 39 mph. In June 1899, Charles Murphy rode a bicycle one mile behind a speeding train. What was his average speed?",
+  "question_short": "The first car speed record was 39 mph. How fast did a cyclist go in 1899?",
+  "choices": ["33 mph", "47 mph", "62 mph"],
+  "answer": "C: 62 mph",
+  "answer_detail": "Riding on planks laid between Long Island train tracks, shielded by a hood on the last car, Murphy covered the mile in 57.8 seconds. He later became a New York City motorcycle cop.",
+  "answer_short": "Charles Murphy rode a mile in 57.8 seconds, tucked behind a Long Island train.",
+  "source": "Guinness World Records",
+  "promo_tag": "Free tote bag this weekend",
+  "promo": "Say this answer at the register Friday through Sunday for a free Sports Plus tote bag. While supplies last."
+}
