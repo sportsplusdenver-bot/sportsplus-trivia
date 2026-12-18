@@ -1,0 +1,11 @@
+{
+  "sport": "Basketball",
+  "date": "2026-12-16",
+  "question": "On this date in 1961, Wilt Chamberlain dropped 50 on the Chicago Packers and kicked off the longest streak of straight 50-point games in NBA history. How many games in a row did it last?",
+  "question_short": "Wilt Chamberlain's record streak of straight 50-point games began Dec. 16, 1961. How long did it last?",
+  "choices": ["4 games", "7 games", "12 games"],
+  "answer": "B: 7 straight games",
+  "answer_detail": "Wilt scored 50+ every night from Dec. 16 to Dec. 29, 1961, pulling down at least 15 rebounds in each game too. No one in NBA history has strung together more.",
+  "answer_short": "Seven in a row, Dec. 16 to 29, 1961. Nobody has topped it since.",
+  "source": "Guinness World Records, Statitudes"
+}

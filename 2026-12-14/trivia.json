@@ -1,0 +1,11 @@
+{
+  "sport": "Baseball",
+  "date": "2026-12-14",
+  "question": "Roger Maris died 41 years ago today. In 1961, with Mickey Mantle batting behind him, Maris hit a record 61 homers. How many times was he intentionally walked that season?",
+  "question_short": "Maris hit 61 homers in 1961. How many intentional walks did he get?",
+  "choices": ["13 times", "Not once", "27 times"],
+  "answer": "B: Not once",
+  "answer_detail": "Nobody wanted to put Maris on base with Mickey Mantle, who hit 54 homers himself, batting right behind him. Maris drew zero intentional walks all season.",
+  "answer_short": "With Mickey Mantle on deck, pitchers never dared walk Maris on purpose.",
+  "source": "MLB.com"
+}

@@ -1,0 +1,11 @@
+{
+  "sport": "Football",
+  "date": "2026-12-15",
+  "question": "Dec. 15, 1946: hours after gamblers offered him a bribe, Giants QB Frank Filchock played the NFL title game anyway. He threw both Giants touchdowns. How many interceptions did he throw?",
+  "question_short": "Hours after a bribe offer, Frank Filchock played the 1946 NFL title game. How many interceptions?",
+  "choices": ["Just one", "Six", "Three"],
+  "answer": "B: Six, in a 24-14 loss",
+  "answer_detail": "Filchock went 9 for 26 with 2 TDs and 6 picks as the Bears won 24-14. He was later suspended indefinitely, played in Canada, then became the Denver Broncos' first head coach in 1960.",
+  "answer_short": "Six picks in a 24-14 loss. He later became the Broncos' first head coach.",
+  "source": "Pro-Football-Reference"
+}
