@@ -1,0 +1,11 @@
+{
+  "sport": "Soccer",
+  "date": "2026-12-19",
+  "question": "43 years ago tonight, the original World Cup trophy was stolen in Rio and never recovered. It sat behind bulletproof glass. How did the thieves get past it?",
+  "question_short": "The original World Cup trophy sat behind bulletproof glass in 1983. How did thieves beat it?",
+  "choices": ["Drilled through the glass", "Took the guard's keys", "Pried off the wooden frame"],
+  "answer": "C: Pried off the wooden frame",
+  "answer_detail": "The glass was bulletproof, but the case around it was just wood, so a crowbar did the job. The kicker: Brazil's soccer federation had the real trophy out on display while the replica was locked in a safe.",
+  "answer_short": "The real trophy was on display in a wood-framed case. The replica was in the safe.",
+  "source": "Jovem Pan, BeSoccer"
+}
