@@ -1,0 +1,11 @@
+{
+ "sport": "Hockey",
+ "date": "2026-12-20",
+ "question": "Before the Avalanche, Denver's NHL team was the Colorado Rockies (1976-82). They made the playoffs just once, in 1978. How many of their 80 games did they win that season?",
+ "question_short": "The NHL's Colorado Rockies made the playoffs once. How many of 80 games did they win?",
+ "choices": ["Just 19", "31", "42"],
+ "answer": "A: Just 19 wins",
+ "answer_detail": "They went 19-40-21 and still took second in a weak Smythe Division. Vancouver and St. Louis won 20 each but had fewer points. The Flyers swept Colorado in two games. In 1982 the team left and became the New Jersey Devils.",
+ "answer_short": "At 19-40-21, they still finished second in their division. Today they're the New Jersey Devils.",
+ "source": "Hockey-Reference"
+}
