@@ -1,0 +1,11 @@
+{
+  "sport": "Baseball",
+  "date": "2026-12-21",
+  "question": "The Montreal Expos played 36 seasons (1969-2004) with aces like Steve Rogers, Dennis Martinez and Pedro Martinez. How many times did an Expos pitcher win 20 games in a season?",
+  "question_short": "The Expos played 36 seasons in Montreal. How many times did a pitcher win 20?",
+  "choices": ["Just once", "6 times", "11 times"],
+  "answer": "A: Just once",
+  "answer_detail": "Ross Grimsley went 20-11 in 1978, getting No. 20 with a complete game in St. Louis on the season's final day. No other Expos pitcher reached 20 before the team moved to Washington.",
+  "answer_short": "Only Ross Grimsley, 20-11 in 1978, who won No. 20 on the season's final day.",
+  "source": "SABR"
+}
