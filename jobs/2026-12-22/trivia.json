@@ -1,0 +1,11 @@
+{
+  "sport": "Football",
+  "date": "2026-12-22",
+  "question": "Hall of Fame punter Ray Guy was born on this day in 1949. He punted 1,049 times in 14 seasons with the Raiders. How many of those punts got blocked?",
+  "question_short": "Ray Guy punted 1,049 times in 14 NFL seasons. How many got blocked?",
+  "choices": ["Just 3", "17", "31"],
+  "answer": "A: Just 3 of 1,049",
+  "answer_detail": "The Raiders made Guy the first punter ever taken in the first round (23rd overall, 1973). He averaged 42.4 yards a kick, and in 2014 he became the first pure punter in the Hall of Fame.",
+  "answer_short": "Guy, a 1973 first-round pick, became the first pure punter in the Hall of Fame.",
+  "source": "Pro Football Hall of Fame"
+}
