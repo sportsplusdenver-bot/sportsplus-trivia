@@ -1,0 +1,11 @@
+{
+  "sport": "Sailing",
+  "date": "2026-12-26",
+  "question": "The Sydney to Hobart yacht race starts every December 26. In 1945, the first winner needed more than six and a half days to cover the 628 nautical miles. Going into this year's race, how fast is the record?",
+  "question_short": "Sydney to Hobart's first winner needed 6+ days in 1945. How fast is today's record?",
+  "choices": ["About 3 days", "Just over 33 hours", "Under 24 hours"],
+  "answer": "B: 1 day, 9 hours, 15 min",
+  "answer_detail": "Rani took 6 days, 14 hours in 1945. LDV Comanche set the record in 2017, finishing in 1 day, 9 hours, 15 minutes, 24 seconds. It still stood heading into the 2026 race.",
+  "answer_short": "LDV Comanche's 2017 run: 1 day, 9 hours, 15 minutes. Rani took 6 days, 14 hours.",
+  "source": "Rolex Sydney Hobart"
+}
