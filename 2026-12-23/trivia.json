@@ -1,0 +1,11 @@
+{
+  "sport": "Basketball",
+  "date": "2026-12-23",
+  "question": "Nikola Jokic dropped 56 on the Timberwolves last Christmas, yet that ranks only third in NBA Christmas Day history. The record came in 1984 from Knicks star Bernard King, in a loss. How many did he score?",
+  "question_short": "Jokic's 56 last Christmas ranks only third. How many did Bernard King score on Christmas 1984?",
+  "choices": ["60 points", "67 points", "73 points"],
+  "answer": "A: 60 points",
+  "answer_detail": "King hit 19 of 30 shots and 22 of 26 free throws, but the Nets still won 120-114. His 60 topped Wilt Chamberlain's 59 from 1961, a Christmas record that had stood for 22 years.",
+  "answer_short": "He shot 19-of-30, but the Nets still beat the Knicks 120-114.",
+  "source": "NBA.com"
+}

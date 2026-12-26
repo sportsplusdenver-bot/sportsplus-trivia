@@ -1,0 +1,11 @@
+{
+  "sport": "Hockey",
+  "date": "2026-12-24",
+  "question": "The NHL played 124 games on Christmas Day before the tradition ended in 1971. Gordie Howe still owns the record for most career Christmas Day points. How many did he score?",
+  "question_short": "The NHL used to play on Christmas. How many Christmas Day points did Gordie Howe score?",
+  "choices": ["12 points", "24 points", "41 points"],
+  "answer": "B: 24 points",
+  "answer_detail": "Howe had 12 goals and 24 points in a record 21 Christmas games, including six points on Dec. 25, 1956. Frank Mahovlich is next with 16. No NHL game has been played on Christmas since 1971.",
+  "answer_short": "Howe scored 12 goals and 24 points in 21 Christmas games. Nobody else topped 16.",
+  "source": "NHL.com"
+}

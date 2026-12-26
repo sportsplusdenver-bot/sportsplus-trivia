@@ -1,0 +1,13 @@
+{
+  "sport": "Cycling",
+  "date": "2026-12-25",
+  "question": "In 1933, little-known French rider Francis Faure broke cycling's hour record, which had stood since 1914, on a strange new bike. In 1934 the sport's governing body banned that design from racing. What was it?",
+  "question_short": "A second-rate rider broke cycling's hour record in 1933. His bike was then banned. Which bike?",
+  "choices": ["Aluminum-frame bike", "Recumbent bike", "Solid disc-wheel bike"],
+  "answer": "B: A recumbent bike",
+  "answer_detail": "Faure rode Charles Mochet's lie-back Velocar 45.055 km in an hour, topping Oscar Egg's 1914 mark. The UCI then redefined the racing bike, effectively banning recumbents.",
+  "answer_short": "He rode a lie-back Velocar 45.055 km; the UCI then effectively banned recumbents from racing.",
+  "source": "Wikipedia: Hour record",
+  "promo_tag": "Free tote bag this weekend",
+  "promo": "Say this answer at the register Friday through Sunday for a free Sports Plus tote bag. While supplies last."
+}
