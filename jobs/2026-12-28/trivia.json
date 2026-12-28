@@ -1,0 +1,11 @@
+{
+  "sport": "Baseball",
+  "date": "2026-12-28",
+  "question": "Born on this date in 1900, Ted Lyons pitched 21 seasons for the White Sox. In 1942, at age 41, he made 20 starts. How many of them did he finish himself?",
+  "question_short": "In 1942, 41-year-old Ted Lyons started 20 games. How many did he complete?",
+  "choices": ["Just 8", "13", "All 20 of them"],
+  "answer": "C: All 20 of them",
+  "answer_detail": "Lyons went the distance in every start, finished 14-6 and led the AL with a 2.10 ERA. Then he joined the Marines. He never threw a pitch in the minors and won 260 games, all for Chicago.",
+  "answer_short": "He went 14-6 with an AL-best 2.10 ERA, then left to join the Marines.",
+  "source": "Baseball Hall of Fame"
+}
