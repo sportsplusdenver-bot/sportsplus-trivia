@@ -1,0 +1,11 @@
+{
+  "sport": "Football",
+  "date": "2026-12-29",
+  "question": "On this day in 1957, the Lions won what is still their last NFL title, with backup QB Tobin Rote filling in for an injured Bobby Layne. By how many points did Detroit beat Cleveland?",
+  "question_short": "The Lions' last NFL title came 69 years ago today. How much did they win by?",
+  "choices": ["3 points", "17 points", "45 points"],
+  "answer": "C: 45 points (59-14)",
+  "answer_detail": "With Layne out with a broken ankle, Rote threw four touchdowns and ran for another as Detroit routed Cleveland 59-14 at Briggs Stadium. The Lions haven't won a league title since, a 69-year drought.",
+  "answer_short": "Backup Tobin Rote had five touchdowns in a 59-14 rout. Detroit hasn't won since.",
+  "source": "Pro-Football-Reference"
+}
