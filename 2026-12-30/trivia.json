@@ -1,0 +1,11 @@
+{
+  "sport": "Basketball",
+  "date": "2026-12-30",
+  "question": "LeBron James, born on this date in 1984, scored at least 10 points in every regular-season game from January 2007 until December 2025. How many games in a row was that?",
+  "question_short": "LeBron scored 10+ in every game from 2007 to 2025. How many straight games?",
+  "choices": ["1,297 games", "943 games", "1,612 games"],
+  "answer": "A: 1,297 games",
+  "answer_detail": "The run began Jan. 6, 2007 and ended in Toronto in December 2025, when he scored 8 but set up Rui Hachimura's buzzer-beating game-winner. Michael Jordan is next at 866.",
+  "answer_short": "Nearly 19 years! It ended at 8 points, on his game-winning assist.",
+  "source": "NBA.com / AP"
+}

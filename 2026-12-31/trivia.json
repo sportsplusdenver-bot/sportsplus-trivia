@@ -1,0 +1,11 @@
+{
+  "sport": "Hockey",
+  "date": "2026-12-31",
+  "question": "On Dec. 31, 1988, Mario Lemieux scored five goals five different ways: even strength, power play, shorthanded, penalty shot and empty net. How many other NHL players have done that in one game?",
+  "question_short": "Mario Lemieux once scored 5 goals 5 different ways in one game. How many others have?",
+  "choices": ["None, ever", "Three", "Seven"],
+  "answer": "A: Nobody else, ever",
+  "answer_detail": "Lemieux scored at even strength, on the power play and shorthanded in the first period, buried a penalty shot in the second, then hit the empty net with one second left. He added three assists: 8 points in an 8-6 win over New Jersey.",
+  "answer_short": "Nobody. His fifth goal hit the empty net with one second left on Dec. 31, 1988.",
+  "source": "NHL.com"
+}

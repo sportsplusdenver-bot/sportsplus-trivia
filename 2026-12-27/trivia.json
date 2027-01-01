@@ -1,0 +1,11 @@
+{
+  "sport": "Baseball",
+  "date": "2026-12-27",
+  "question": "The Rockies have played 34 seasons in Denver, made five postseasons and even reached the 2007 World Series. How many NL West division titles have they won?",
+  "question_short": "34 seasons, five playoff trips, one World Series. How many NL West titles for the Rockies?",
+  "choices": ["Three titles", "One title", "Zero, not one"],
+  "answer": "C: Zero, not one",
+  "answer_detail": "All five Rockies playoff trips, including the 2007 pennant run, came as a Wild Card. As of 2026, they and the Marlins are the only expansion teams still waiting on a first division title.",
+  "answer_short": "Every Rockies playoff trip, even the 2007 pennant, came as a Wild Card.",
+  "source": "MLB.com / Baseball-Reference"
+}
